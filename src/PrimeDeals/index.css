@@ -1,0 +1,14 @@
+.prime-failure-image {
+    width: 95%;
+    min-height: 400px;
+    max-height: 700px;
+    margin: 20px;
+}
+
+.loader-style {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}

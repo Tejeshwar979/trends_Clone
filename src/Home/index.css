@@ -1,0 +1,30 @@
+.home-main-cont {
+    display: flex;
+    flex-direction: column;
+}
+
+.home-shop-now {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.Main-home-content-container {
+    width: 500px;
+}
+
+.clothes-get-you-notices-logo {
+    height: 500px;
+    margin-left: 40px;
+}
+
+.shopNowButton {
+    height: 40px;
+    width: 100px;
+    border-radius: 10px;
+    background-color: rgb(28, 71, 214);
+    color: white;
+    border-width: none;
+    border-style: none;
+}

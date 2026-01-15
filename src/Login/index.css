@@ -1,0 +1,36 @@
+.image-logo {
+    height: 200px;
+    width: 500px;
+}
+
+.div-cont {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.div-cont-input-label {
+    display: flex;
+    flex-direction: column;
+}
+
+.input-style {
+    height: 40px;
+    width: 400px;
+    border-radius: 5px;
+    padding-left: 10px;
+}
+
+.button-style {
+    height: 30px;
+    width: 100px;
+    background-color: rgb(50, 148, 223);
+    border-radius: 2px;
+    border-style: none;
+    border-radius: none;
+    border-width: none;
+    color: #ffffff;
+    margin-top: 10px;
+}

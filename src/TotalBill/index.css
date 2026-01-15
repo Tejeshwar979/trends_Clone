@@ -1,0 +1,22 @@
+.totalbill-style {
+    font-size: 30px;
+    color: black;
+}
+
+.total-bill-cont {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-end;
+    padding-right: 80px;
+}
+
+.order-place-btn {
+    height: 40px;
+    width: 100px;
+    border-radius: 10px;
+    background-color: rgb(28, 71, 214);
+    color: white;
+    border-width: none;
+    border-style: none;
+}

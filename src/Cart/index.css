@@ -1,0 +1,36 @@
+.cart-mycart-removeall-style {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding-left: 150px;
+    padding-right: 150px;
+}
+
+.cart-is-empty {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.my-cart-heading-style {
+    text-align: center;
+}
+
+.removealltext {
+    cursor: pointer;
+    color: #0D6EFD;
+    margin-right: 5px;
+}
+
+.main-cont-cart-style {
+    margin-top: 20px;
+}
+
+.trash-can-remove-style {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}

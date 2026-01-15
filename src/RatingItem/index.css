@@ -1,0 +1,13 @@
+.rating-image {
+    width: 200px;
+}
+
+.rating-list-item {
+    list-style-type: none;
+    cursor: pointer;
+}
+
+.rating-up-style {
+    display: flex;
+    flex-direction: row;
+}
